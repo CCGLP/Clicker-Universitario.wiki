@@ -1,0 +1,3 @@
+Clickar suma recursos, comprar generadores por estos mismos recursos, genera más recursos por segundo, y comprar upgrades de nuevo por estos mismos recursos generan o recursos o (importante) un recurso secundario que llevará al final a generar MÁS recursos. Leche que comen los gatos→ QUE GENERA cookies por alguna extraña razón. Puede ser tan absurdo como eso. 
+
+O más complicado como por ejemplo generar varios recursos a la vez y intentar equilibrarlos un poco, pero esto lleva a una complicación del diseño y del equilibrio del juego muy muy EXPONENCIAL, por lo tanto no sé si merece la pena.  (Profesores, puntos de universidad y alumnos?) Pero la forma de generar Profesores y Alumnos debería ser la forma de crear multiplicadores para el recurso principal (pu)
